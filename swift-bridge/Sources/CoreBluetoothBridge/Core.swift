@@ -151,7 +151,8 @@ func cb_json_safe(_ value: Any) -> Any {
     case let dict as NSDictionary:
         var object: [String: Any] = [:]
         for (key, value) in dict {
-            object[String(describing: key)] = cb_json_safe(value)
+            let keyString = (key as? CBUUID)?.uuidString ?? String(describing: key)
+            object[keyString] = cb_json_safe(value)
         }
         return object
     case let array as [Any]:
