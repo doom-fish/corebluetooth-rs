@@ -39,9 +39,9 @@ after you set it.
 
 ```toml
 [dependencies]
-corebluetooth-rs = "0.4"
+corebluetooth-rs = "0.5"
 # or, for async delegate streams:
-corebluetooth-rs = { version = "0.4", features = ["async"] }
+corebluetooth-rs = { version = "0.5", features = ["async"] }
 ```
 
 ## Delegates and streams
