@@ -188,7 +188,7 @@ final class CBPeripheralHub: NSObject, CBPeripheralDelegate {
 }
 
 private let peripheralHubLock = NSLock()
-private var peripheralHubKey: UInt8 = 0
+private nonisolated(unsafe) var peripheralHubKey: UInt8 = 0
 
 func cb_peripheral_hub(_ peripheral: CBPeripheral) -> CBPeripheralHub {
     peripheralHubLock.lock()

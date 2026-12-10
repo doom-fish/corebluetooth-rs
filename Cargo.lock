@@ -11,7 +11,7 @@ dependencies = [
 
 [[package]]
 name = "corebluetooth-rs"
-version = "0.5.0"
+version = "0.5.1"
 dependencies = [
  "apple-cf",
  "doom-fish-utils",
